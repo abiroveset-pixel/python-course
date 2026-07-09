@@ -1,0 +1,26 @@
+[
+  {
+    "first_name": "John",
+    "email": "john@gmail.com",
+    "birthday": "2002-05-15",
+    "group": "Friend",
+    "phones": [
+      {
+        "phone": "87011234567",
+        "type": "mobile"
+      }
+    ]
+  },
+  {
+    "first_name": "Alice",
+    "email": "alice@gmail.com",
+    "birthday": "2001-08-10",
+    "group": "Work",
+    "phones": [
+      {
+        "phone": "87017654321",
+        "type": "work"
+      }
+    ]
+  }
+]

@@ -1,0 +1,4 @@
+first_name,email,birthday,group,phone,phone_type
+Alice,alice@gmail.com,1990-05-12,Friend,555-0101,mobile
+Bob,bob@work.com,1985-11-03,Work,555-0202,work
+Carol,carol@example.com,1978-02-20,Family,555-0303,home
